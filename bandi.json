@@ -717,26 +717,36 @@
   },
   {
    "id": "sardegna-competitivita-imprese-42-5",
-   "titolo": "Sardegna – Avviso Fondo di Competitività delle imprese: prestiti per investimenti produttivi (42,5 milioni)",
+   "titolo": "Sardegna – Fondo di Competitività delle Imprese: prestiti per piani di investimento (42,5 milioni)",
    "ente": "Regione Autonoma della Sardegna",
-   "gestore": "Regione Sardegna",
-   "tipo": "Finanziamento a condizioni di mercato",
+   "gestore": "SFIRS S.p.A. (in house RAS); titolare Centro Regionale di Programmazione",
+   "tipo": "Finanziamento a condizioni di mercato (sportello)",
    "settore": "Investimenti produttivi",
    "territorio": "Sardegna",
-   "statoForzato": "Da verificare",
-   "statoNota": "Fonte secondaria (articolo del 03/09/2026): avviso «pubblicato», date di domanda non indicate.",
-   "dotazione": "€ 42.500.000",
-   "importoMin": "Prestiti da € 100.000",
-   "importoMax": "Prestiti fino a € 5.000.000",
-   "aiuto": "Prestiti a condizioni di mercato",
-   "beneficiari": "Micro, piccole, medie e grandi imprese con investimenti in unità produttive in Sardegna (quota specifica per il Sulcis Iglesiente)",
-   "speseAmm": "Investimenti materiali e immateriali (impianti, macchinari, attrezzature, arredi); acquisizione di unità produttive, ampliamento, diversificazione, ristrutturazione, reindustrializzazione",
-   "link": "https://www.unionesarda.it/economia/sardegna-bando-da-42-5-milioni-per-nuovi-investimenti-produttivi-umafz7vb",
-   "sintesi": "Prestiti da 100.000 a 5 milioni di euro alle imprese sarde per nuovi investimenti produttivi, con 42,5 milioni di dotazione.",
-   "criticita": "FONTE SECONDARIA (Unione Sarda): avviso ufficiale non letto; date, percentuali e modalità di domanda non presenti.",
-   "fonteRif": "Unione Sarda, 03/09/2026",
-   "livello": "parziale",
-   "verifica": "2026-12-08"
+   "dotazione": "€ 42.500.000 (20 mln PR FESR 2021-27 Az. 1.3.4; 2,5 mln PN JTF Sulcis Iglesiente; 20 mln risorse regionali)",
+   "importoMin": "€ 100.000",
+   "importoMax": "€ 5.000.000",
+   "aiuto": "Leasing finanziario immobiliare, sale and lease-back, mutuo ipotecario, leasing d'azienda a condizioni di mercato; durata max 20 anni (leasing immobiliare), 10 (macchinari/impianti), 15 (mutuo)",
+   "beneficiari": "MPMI con unità produttiva in Sardegna; grandi imprese solo con risorse regionali",
+   "speseAmm": "Investimenti materiali e immateriali per creazione, ampliamento (entro 20%), diversificazione, ristrutturazione, acquisizione, reindustrializzazione o riattivazione di unità produttive",
+   "link": "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/ec20ca3d-9af6-4627-be55-67edfb3dcfbe/all-a-avviso-fondocompetitivitaimprese.pdf",
+   "sintesi": "Prestiti da 100.000 a 5 milioni di euro a MPMI sarde per piani di investimento, tramite SFIRS; sportello aperto dal 24/09/2026 al 30/06/2027.",
+   "criticita": "Testo letto solo fino a circa 100.000 caratteri su 130.000 (appendice documentale non letta). Sportello a esaurimento: verificare la chiusura anticipata.",
+   "fonteRif": "Avviso Det. n. 7906/822 del 10/08/2026 (RAS); Unione Sarda 03/09/2026",
+   "verifica": "2026-12-08",
+   "apertura": "2026-09-24T12:00",
+   "scadenza": "2027-06-30T12:00",
+   "scadenzaNota": "Sportello a esaurimento: valutazione in ordine cronologico, possibile chiusura anticipata al raggiungimento della dotazione (maggiorata del 20%).",
+   "percentuale": "Tasso fisso = EURIRS alla firma + spread; mutuo non oltre il 75% del Piano; istruttoria 0,50% (min. € 1.500)",
+   "requisiti": "Iscrizione al Registro imprese; non in difficoltà (Reg. UE 651/2014), nessuna procedura concorsuale o debito fiscale/previdenziale definitivo; Piano organico di durata max 36 mesi (proroga 6), finanziariamente sostenibile, non limitato a terreni/immobili; rispetto DNSH e climate proofing; mancanza di credito sufficiente sul mercato",
+   "esclusi": "Attività illecite, delocalizzazioni, tabacco e distillati, armi, giochi, attività finanziarie e assicurative, pesca e acquacoltura, produzione agricola primaria, carbone, siderurgia, trasporti, energia, banda larga, nucleare, discariche e combustibili fossili (salvo eccezioni)",
+   "speseNon": "Nel leasing d'azienda: brevetti, software, arredi, automezzi, macchinari generici, scorte, avviamento, perizie",
+   "modalita": "Solo piattaforma SIPES (regione.sardegna.it) con PEC, firma digitale e SPID/CIE/CNS",
+   "documenti": "Domanda con bollo, procura, documento d'identità, descrizione del Piano, dichiarazione dimensione d'impresa, assetto proprietario, dichiarazioni DNSH (matrice ambientale oltre 10 mln), climate proofing, antiriciclaggio, perizia di stima giurata; elenco per forma tecnica in appendice (non letto)",
+   "contatti": "Chiarimenti: crp@pec.regione.sardegna.it; SFIRS: sfirs@legalmail.it; RUP ing. Marco Naseddu",
+   "allegati": [
+    "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/ec20ca3d-9af6-4627-be55-67edfb3dcfbe/all-a-avviso-fondocompetitivitaimprese.pdf"
+   ]
   },
   {
    "id": "liguria-efficientamento-energetico-2026",
@@ -830,10 +840,11 @@
    "link": "https://www.regione.sicilia.it/la-regione-informa/attivita-produttive-quattro-bandi-imprese-sviluppo-innovazione",
    "pubblicazione": "2026-04-21",
    "sintesi": "Presentati il 21/04/2026 quattro bandi del PR FESR Sicilia.",
-   "criticita": "La notizia non riporta date di apertura/scadenza né link ai singoli avvisi: stato non verificabile, da controllare sul portale Bandi e avvisi della Regione.",
+   "criticita": "Al 21-23/04/2026 la Regione annunciava avvisi definitivi «a breve»; non trovati avvisi pubblicati con date. Stato non verificabile: controllare Bandi e avvisi della Regione.",
    "fonteRif": "Comunicato Regione Siciliana 21/04/2026",
-   "verifica": "2026-12-07",
-   "gestore": null
+   "verifica": "2026-12-08",
+   "gestore": "Dipartimento attività produttive – Regione Siciliana",
+   "importoMin": "Az. 1.3.2 territorializzata: programmi tra € 500.000 e € 3.000.000"
   },
   {
    "id": "sicilia-piace-2",
@@ -844,16 +855,28 @@
    "territorio": "Sicilia",
    "apertura": "2026-07-20",
    "scadenza": "2026-08-03T12:59",
-   "dotazione": "€ 300.000 (voce comunicazione)",
+   "dotazione": "€ 840.000 complessivi, di cui € 300.000 per attività di comunicazione",
    "aiuto": "Contributo in conto capitale",
    "beneficiari": "Imprese di marketing e pubblicità, soggetti dei Distretti produttivi, imprese di comunicazione locale, centri commerciali naturali",
    "modalita": "PDF firmato digitalmente via portale export.regione.sicilia.it",
    "link": "https://regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-sicilia-piace-2026-soggetti-privati-seconda-finestra",
    "sintesi": "Seconda finestra dal 20/07 al 03/08/2026, pubblicata il 01/07/2026.",
-   "criticita": "Chiuso. Percentuale di contributo e spese ammissibili non presenti nella pagina.",
+   "criticita": "Chiuso il 03/08/2026. Percentuale di contributo non indicata nell'avviso (solo tetti di importo).",
    "fonteRif": "Pagina Regione Siciliana",
-   "verifica": "2026-12-07",
-   "gestore": null
+   "verifica": "2026-12-08",
+   "gestore": "Dipartimento attività produttive – Regione Siciliana",
+   "importoMax": "Fino a € 30.000 (IVA esclusa) per progetto; fino a € 20.000 per attività di comunicazione",
+   "requisiti": "Sede in Sicilia, MPMI, iscrizione REA, DURC regolare, assenza cause ostative (antimafia, condanne, procedure concorsuali), rispetto de minimis; un solo progetto per soggetto",
+   "esclusi": "Produzione primaria agricola, pesca e acquacoltura; settore turismo",
+   "speseAmm": "Spese legate al progetto dalla pubblicazione dell'avviso; entro il 30% del costo: consulenze tecnico-scientifiche, progettazioni, pubblicazioni, eventi artistici/musicali/sportivi funzionali",
+   "speseNon": "Pranzi e cene di gala, acquisto di immobili, mobili e attrezzature, materie prime, spese anteriori alla domanda, pagamenti in contanti/bancomat/carta/assegni, diritti d'immagine, premi, costi di intitolazione, spese non in allegato 3",
+   "documenti": "Istanza (All. 1), relazione progettuale (All. 2), piano finanziario (All. 3), dichiarazioni DPR 445/2000; per associazioni/distretti statuto, decreto di riconoscimento, elenco aziende",
+   "obblighi": "Progetto concluso e pagato entro 30/12/2026; liquidazione via PEC entro 31/12/2026; comunicare cambi date entro 30/10 e rimodulazioni >20%; tracciabilità pagamenti; logo Regione",
+   "contatti": "PEC dipartimento.attivita.produttive@certmail.regione.sicilia.it; help desk exportsicilia@servizispeciali.it; tel. 091 7071111",
+   "allegati": [
+    "https://regione.sicilia.it/system/files/2026-07/AVVISO%20AL%20DDG%202009%20DEL%2030%2006%202026%20PRIVATI_0.pdf",
+    "https://regione.sicilia.it/system/files/2026-07/DDG%202009%20DEL%2030%2006%202026%20PRIVATI_0.pdf"
+   ]
   },
   {
    "id": "sicilia-fiere-2026",
@@ -869,10 +892,14 @@
    "link": "https://www.regione.sicilia.it/index%2ephp/istituzioni/servizi-informativi/bandi/avviso-manifestazione-d-interesse-eventi-fieristici-internazionali-marzo-dicembre-2026",
    "pubblicazione": "2026-03-13",
    "sintesi": "Selezione di MPMI per partecipare a fiere internazionali (PR FESR 2021/27 Azione 1.3.3 e POC 2014/20 Azione 1.3.1).",
-   "criticita": "Chiuso il 30/06/2026. Dotazione non indicata.",
+   "criticita": "Chiuso il 30/06/2026. Requisiti, spese, dotazione e contributo sono nell'archivio ZIP dell'avviso, non leggibile in questa run.",
    "fonteRif": "Pagina Regione Siciliana",
-   "verifica": "2026-12-07",
-   "gestore": null
+   "verifica": "2026-12-08",
+   "gestore": "Dipartimento attività produttive – Regione Siciliana",
+   "contatti": "Dipartimento attività produttive, Palazzo Orleans, Piazza Indipendenza 21, Palermo; tel. 091 7071111; n. verde 800894318",
+   "allegati": [
+    "https://www.regione.sicilia.it/system/files/2026-03/Avviso%20Fiere%20marzo-dicembre%202026.zip"
+   ]
   },
   {
    "id": "isi-2025",
@@ -1815,6 +1842,32 @@
    "fonteRif": "Pagina Regione Toscana 'Bandi aperti' letta l'08/12/2026 (solo elenco: la pagina di dettaglio non è stata letta)",
    "livello": "parziale",
    "verifica": "2026-12-08"
+  },
+  {
+   "id": "sardegna-mediet-2026-voucher",
+   "titolo": "Sardegna – Voucher internazionalizzazione agroalimentare: MeDiet 2026 (Tokyo)",
+   "ente": "Regione Autonoma della Sardegna – Assessorato dell'Industria",
+   "tipo": "Voucher / contributo a fondo perduto",
+   "settore": "Agroalimentare / internazionalizzazione",
+   "territorio": "Sardegna",
+   "scadenza": "2026-07-06T12:00",
+   "importoMax": "€ 8.000",
+   "aiuto": "Contributo a fondo perduto diretto e indiretto (percentuale non indicata)",
+   "beneficiari": "Imprese iscritte alla CCIAA con sede operativa in Sardegna, industria alimentare e bevande (ATECO divisioni 10 e 11), in de minimis",
+   "requisiti": "Non in liquidazione, fallimento o procedure concorsuali; regime de minimis (Reg. UE 2023/2831)",
+   "speseAmm": "Obbligatorie: stand collettivo, B2B, walk around tasting, cooking show; entro massimale: biglietto aereo, hotel, spedizione materiali",
+   "modalita": "PEC a industria@pec.regione.sardegna.it con modulo firmato digitalmente",
+   "obblighi": "Penale € 2.000 in caso di mancata partecipazione all'evento",
+   "contatti": "RUP Marco Palmas, mapalmas@regione.sardegna.it",
+   "link": "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/b8850ae2-0f37-419b-aaee-b809d1fc9987/avviso-mediet-2026.pdf",
+   "allegati": [
+    "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/b8850ae2-0f37-419b-aaee-b809d1fc9987/avviso-mediet-2026.pdf"
+   ],
+   "sintesi": "Voucher fino a 8.000 € per partecipare a MeDiet 2026 (Tokyo, 16-17/10/2026); finestra chiusa il 06/07/2026.",
+   "criticita": "Chiuso. Dotazione e percentuale non indicate nell'avviso.",
+   "fonteRif": "Avviso MeDiet 2026 (RAS)",
+   "verifica": "2026-12-08"
   }
- ]
+ ],
+ "aggiornatoIl": "2026-12-08T10:40:00+01:00"
 }
