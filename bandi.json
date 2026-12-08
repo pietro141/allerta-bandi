@@ -24,7 +24,9 @@
    "sintesi": "Contributo statale sugli interessi dei finanziamenti (o leasing) con cui le PMI acquistano macchinari, attrezzature, software e tecnologie digitali.",
    "criticita": "Stato dello sportello e date di apertura/chiusura NON presenti nella pagina: lo stato resta Da verificare. Ultimo aggiornamento della pagina: 16/11/2026.",
    "fonteRif": "Pagina ufficiale MIMIT letta con WebFetch il 07/12/2026 (aggiornata 16/11/2026)",
-   "verifica": "2026-12-07"
+   "verifica": "2026-12-07",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "on-tasso-zero",
@@ -44,7 +46,9 @@
    "sintesi": "Finanziamento a tasso zero per nuove micro e piccole imprese di giovani under 35 e donne. La quota a fondo perduto è esaurita dal 30/06/2026: restano le domande con solo finanziamento agevolato.",
    "criticita": "Stato generale dello sportello e date non presenti nella pagina (Da verificare). Fondo perduto esaurito per avviso del 30/06/2026. Pagina aggiornata 12/10/2026.",
    "fonteRif": "Pagina ufficiale MIMIT letta con WebFetch il 07/12/2026 (aggiornata 12/10/2026)",
-   "verifica": "2026-12-07"
+   "verifica": "2026-12-07",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "smart-start",
@@ -92,7 +96,9 @@
    "sintesi": "Maggiorazione fiscale del costo di acquisto di macchinari 4.0 e impianti di autoproduzione energetica per investimenti effettuati dal 2026 al 30/09/2028.",
    "criticita": "Stato esplicito e dotazione non presenti nella pagina. I mesi/giorni di prenotazione e conferma sono indicati senza anno. Pagina aggiornata 15/10/2026.",
    "fonteRif": "Pagina ufficiale MIMIT letta con WebFetch il 07/12/2026 (aggiornata 15/10/2026)",
-   "verifica": "2026-12-07"
+   "verifica": "2026-12-07",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "resto-al-sud-2",
@@ -116,7 +122,9 @@
    "fonteRif": "informazionefiscale.it, articolo del 15/10/2025",
    "livello": "parziale",
    "verifica": "2026-12-07",
-   "scadenzaNota": "Domande a sportello dal 15/10/2025 secondo fonte secondaria; chiusura non presente; stato attuale da verificare su invitalia.it"
+   "scadenzaNota": "Domande a sportello dal 15/10/2025 secondo fonte secondaria; chiusura non presente; stato attuale da verificare su invitalia.it",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "consap-prima-casa",
@@ -165,7 +173,9 @@
    "criticita": "FONTE SECONDARIA (partitaiva.it): portale ufficiale non letto. Scadenza del regime 31/12/2026 non verificata su fonte ufficiale; stato Da verificare.",
    "fonteRif": "partitaiva.it, copia del 07/12/2026",
    "livello": "parziale",
-   "verifica": "2026-12-07"
+   "verifica": "2026-12-07",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "ismea-generazione-terra-2026",
@@ -253,7 +263,9 @@
    "sintesi": "Fondi regionali (2,5 milioni di euro nel 2026) per aiutare le famiglie in difficoltà a pagare l'affitto, gestiti dagli Ambiti territoriali: bandi, soglie ISEE e importi sono definiti localmente.",
    "criticita": "ISEE, importi e termini non indicati nella pagina regionale (norma: DGR 5855/2026): rivolgersi al proprio Comune/Ambito. Pagina aggiornata 04/05/2026.",
    "fonteRif": "Pagina Regione Lombardia letta il 07/12/2026",
-   "verifica": "2026-12-07"
+   "verifica": "2026-12-07",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "fvg-edilizia-agevolata-prima-casa",
@@ -271,7 +283,9 @@
    "criticita": "ATTENZIONE: la pagina regionale riporta aggiornamenti fermi al 2023-2024 (domande ammesse fino alla n. 20.896 del 18/12/2023). Non è noto se ci siano oggi finestre di domanda aperte: stato Da verificare.",
    "fonteRif": "Pagina Regione FVG letta il 07/12/2026 (contenuto fermo al 2024)",
    "verifica": "2026-12-07",
-   "livello": "parziale"
+   "livello": "parziale",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "piemonte-artigianato-linea-a-2026",
@@ -296,7 +310,9 @@
    "sintesi": "Sportello 2026-2028 per le imprese artigiane piemontesi: finanziamento agevolato (quota regionale a tasso zero fino al 70%) più fondo perduto del 4-10% sulla quota pubblica, per investimenti da almeno 25.000 € (micro e piccole). Aperto dal 1° dicembre 2026 fino a esaurimento o sospensione.",
    "criticita": "Importo massimo agevolabile non indicato nella pagina. Chiusura non fissata: lo sportello può essere sospeso da Finpiemonte. Norme: L.R. 1/2009, DGR 9-8574/2019, DGR 18-3301 del 16/11/2026, determinazione n. 537 del 30/11/2026; de minimis Reg. (UE) 2023/2831.",
    "fonteRif": "Pagina/atto ufficiale letto con WebFetch il 07-08/12/2026 (Regione Piemonte)",
-   "verifica": "2026-12-08"
+   "verifica": "2026-12-08",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "piemonte-fondo-unico-commercio",
@@ -1138,7 +1154,9 @@
    "verifica": "2026-12-07",
    "sintesi": "Agevolazione per la valorizzazione economica di brevetti da parte delle PMI; sportello aperto dal 25/11/2026 ore 12:00, dotazione € 20 milioni, importo massimo € 140.000.",
    "criticita": "Il testo del bando non è stato letto integralmente e l'eventuale esaurimento fondi dopo il 25/11 non è verificato. Il comunicato MIMIT letto conferma le dotazioni complessive (€ 32 milioni: Brevetti+ 20, Disegni+ 10, Marchi+ 2); importi massimi e intensità provengono da una lettura precedente delle pagine MIMIT e vanno riconfermati sul bando.",
-   "fonteRif": "Comunicato MIMIT (pagina letta il 16/10/2026) + riscontro date del 06/12/2026"
+   "fonteRif": "Comunicato MIMIT (pagina letta il 16/10/2026) + riscontro date del 06/12/2026",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "marchi",
@@ -1163,7 +1181,9 @@
    "verifica": "2026-12-07",
    "sintesi": "Agevolazione per la tutela dei marchi all'estero; sportello aperto dal 03/12/2026 ore 12:00, dotazione € 2 milioni.",
    "criticita": "Testo del bando non letto; possibile esaurimento rapido dei fondi (dotazione ridotta) non verificato.",
-   "fonteRif": "Comunicato MIMIT + riscontro date"
+   "fonteRif": "Comunicato MIMIT + riscontro date",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "disegni",
@@ -1188,7 +1208,9 @@
    "verifica": "2026-12-07",
    "sintesi": "Agevolazione per la valorizzazione di disegni e modelli; apertura sportello prevista il 17/12/2026 ore 12:00, dotazione € 10 milioni.",
    "criticita": "Non ancora aperto. Testo del bando non letto.",
-   "fonteRif": "Comunicato MIMIT + riscontro date"
+   "fonteRif": "Comunicato MIMIT + riscontro date",
+   "statoForzato": "Da verificare",
+   "statoNota": "Nessuna scadenza certa disponibile: stato da verificare sulla fonte."
   },
   {
    "id": "is40",
